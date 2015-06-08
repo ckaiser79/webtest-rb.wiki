@@ -1,6 +1,6 @@
 <em>Page needs to be rewritten</em>
 
-= Required software
+# Required software
 
 * Install git
 * Install ruby (Ver. 2.0.0)
@@ -18,11 +18,11 @@
    webtest-rb/bin> ruby webtest-rb -p
 
 
-== Install Ruby and required gems 
+## Install Ruby and required gems 
 
 On windows install ruby, e.g. using http://rubyinstaller.org/. Version 2.0.0 on Windows x64 ist tested best.
 
-== Install & configure ruby devkit
+## Install & configure ruby devkit
 
 * Install ruby devkit from http://rubyinstaller.org/add-ons/devkit/. 
 * Be sure you use the correct version for your architecture.
@@ -32,7 +32,7 @@ Unzip the directory, then change in the directory and execute:
   ruby dk.rb init 
   ruby dk.rb install
 
-== Supported plugin versions
+## Supported plugin versions
 
 Single plugins:
 
@@ -75,7 +75,7 @@ For rest client support
 </tbody>
 </table>
 
-== Remarks 
+## Remarks 
 
 During the installation of {{{pry}}} an error might occure:
 
@@ -105,13 +105,13 @@ To to avoid this, do not install rdoc for pry:
 
 <tt>gem install pry --no-ri --no-rdoc</tt>
 
-= Checkout your working copy 
+# Checkout your working copy 
 
 Get it from the sources using this command:
 
   git clone https://github.com/ckaiser79/webtest-rb.git
 
-= Configure your working copy =
+# Configure your working copy =
 
   # create default directories and files
   webtest-rb> rake install
