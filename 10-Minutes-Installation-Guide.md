@@ -91,7 +91,7 @@ Get it from the sources using this command:
 
   git clone https://github.com/ckaiser79/webtest-rb.git
 
-# Configure your working copy =
+# Configure your working copy 
 
     # create default directories and files
     webtest-rb> rake install
