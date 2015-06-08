@@ -1,1 +1,1 @@
-* [10 Minute Installation Guido](/ckaiser79/webtest-rb/wiki/10-Minutes-Installation-Guide)
+* [10 Minute Installation Guide](/ckaiser79/webtest-rb/wiki/10-Minutes-Installation-Guide)
