@@ -93,12 +93,12 @@ Get it from the sources using this command:
 
 # Configure your working copy =
 
-  # create default directories and files
-  webtest-rb> rake install
+    # create default directories and files
+    webtest-rb> rake install
 
-  # set apphome to absolute webtest-rb path
-  webtest-rb/conf> edit machine-specific.yml 
+    # set apphome to absolute webtest-rb path
+    webtest-rb/conf> edit machine-specific.yml 
 
-  # test installation
-  webtest-rb/bin> ruby webtest-rb -c -r
+    # test installation
+    webtest-rb/bin> ruby webtest-rb -c -r
 
