@@ -36,10 +36,11 @@ Unzip the directory, then change in the directory and execute:
 
 Single plugins:
 
-|| GEM || VERSION || REMARK || 
-|| rake || 0.9.2.2 ||
-|| rspec || 2.14.0 || latest supported version ||
-|| pry || 0.9.9.6 || optional interactive shell for debugging ||
+| GEM |VERSION|REMARK|
+|:----|-------|:-----|
+| rake | 0.9.2.2 | |
+| rspec | 2.14.0 | latest supported version |
+| pry | 0.9.9.6  | optional interactive shell for debugging |
 
 For browser based tests:
 
