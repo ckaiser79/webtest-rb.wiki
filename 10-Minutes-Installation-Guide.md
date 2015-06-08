@@ -44,67 +44,46 @@ Single plugins:
 
 For browser based tests:
 
-|| GEM || VERSION || REMARK || 
-|| watir-webdriver || 0.6.4 || ||
+| GEM |VERSION|REMARK|
+|:----|-------|:-----|
+| watir-webdriver |0.6.4 | | 
 
 For rest client support
 
-<table>
-<thead>
-<tr>
-  <th>GEM</th>
-  <th>VERSION</th>
-  <th>REMARK</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>json</td>
-  <td>0.6.4</td>
-  <td>json parser</td>
-</tr>
-<tr>
-  <td>rest-client</td>
-  <td>1.6.7</td>
-  <td>like curl</td>
-</tr>
-<tr>
-  <td>nokogiri</td>
-  <td>1.6.3.1</td>
-  <td>xml parser</td>
-</tr>
-</tbody>
-</table>
+| GEM |VERSION|REMARK|
+|:----|-------|:-----|
+|json|0.6.4| json parser|
+|nokogiri|1.6.3.1| xml parser|
+|rest-client|1.6.7| like curl|
 
 ## Remarks 
 
-During the installation of {{{pry}}} an error might occure:
+During the installation of <tt>pry<tt> an error might occure:
 
-  Installing RDoc documentation for pry-0.9.12...
+    Installing RDoc documentation for pry-0.9.12...
 
-  RDoc::Parser::Ruby failure around line 25 of
-  lib/pry/commands/ls.rb
+    RDoc::Parser::Ruby failure around line 25 of
+    lib/pry/commands/ls.rb
 
-Before reporting this, could you check that the file you're documenting
-has proper syntax:
+    Before reporting this, could you check that the file you're documenting
+    has proper syntax:
 
-  /usr/bin/ruby1.9.1 -c lib/pry/commands/ls.rb
+    /usr/bin/ruby1.9.1 -c lib/pry/commands/ls.rb
 
-  RDoc is not a full Ruby parser and will fail when fed invalid ruby programs.
+    RDoc is not a full Ruby parser and will fail when fed invalid ruby programs.
 
-  The internal error was:
+    The internal error was:
 
         (NoMethodError) undefined method `name' for #<RDoc::RubyToken::TkDOT:0x00000002763e58>
 
-  ERROR:  While generating documentation for pry-0.9.12
-  ... MESSAGE:   undefined method `name' for #<RDoc::RubyToken::TkDOT:0x00000002763e58>
-  ... RDOC args: --op /var/lib/gems/1.9.1/doc/pry-0.9.12/rdoc lib --title pry-0.9.12 Documentation --quiet
-  christian@saturn:~/developing/svnwork/webtest-rb/spec$ sudo gem install pry --no-ri --no-rdoc
-
+    ERROR:  While generating documentation for pry-0.9.12
+    ... MESSAGE:   undefined method `name' for #<RDoc::RubyToken::TkDOT:0x00000002763e58>
+    ... RDOC args: --op /var/lib/gems/1.9.1/doc/pry-0.9.12/rdoc lib --title pry-0.9.12 Documentation --quiet
+    me@host:~/developing/svnwork/webtest-rb/spec$ sudo gem install pry --no-ri --no-rdoc
 
 To to avoid this, do not install rdoc for pry:
 
-<tt>gem install pry --no-ri --no-rdoc</tt>
+    gem install pry --no-ri --no-rdoc
 
 # Checkout your working copy 
 
