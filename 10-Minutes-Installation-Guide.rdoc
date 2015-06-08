@@ -48,10 +48,32 @@ For browser based tests:
 
 For rest client support
 
-|| GEM || VERSION || REMARK || 
-|| json || 0.6.4 || json parser ||
-|| rest-client|| 1.6.7 || like curl ||
-|| noikogiri || 1.6.3.1 || xml parser ||
+<table>
+<thead>
+<tr>
+  <th>GEM</th>
+  <th>VERSION</th>
+  <th>REMARK</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>json</td>
+  <td>0.6.4</td>
+  <td>json parser</td>
+</tr>
+<tr>
+  <td>rest-client</td>
+  <td>1.6.7</td>
+  <td>like curl</td>
+</tr>
+<tr>
+  <td>nokogiri</td>
+  <td>1.6.3.1</td>
+  <td>xml parser</td>
+</tr>
+</tbody>
+</table>
 
 == Remarks 
 
@@ -87,7 +109,7 @@ To to avoid this, do not install rdoc for pry:
 
 Get it from the sources using this command:
 
-{{{git clone https://code.google.com/p/webtest-rb/}}}
+  git clone https://github.com/ckaiser79/webtest-rb.git
 
 = Configure your working copy =
 
